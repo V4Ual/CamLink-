@@ -1,6 +1,6 @@
 # CamLink — Windows Virtual Webcam & Phone Microphone (Android + Python)
 
-CamLink turns up to 4 Android phones into a low-latency **Windows Virtual Webcam** and **Microphone** over **Wi-Fi** or **USB (`adb reverse`)**, with an iVCam-style desktop receiver, multi-phone grid, photo/MP4 recording, and full two-way audio management.
+CamLink turns up to 4 Android phones into a low-latency **Windows Virtual Webcam** and **Microphone** over **Wi-Fi** or **USB (`adb reverse`)**, with an iVCam-style desktop receiver, multi-phone grid, photo/MP4 recording, and full two-way audio management
 
 ---
 
