@@ -1,0 +1,41 @@
+# Python & PyInstaller
+__pycache__/
+*.py[cod]
+*$py.class
+*.spec.bak
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# User captures & local runtime data
+captures/
+*.log
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/build/
+*.apk
+*.aab
+*.ipa
+
+# Android / Gradle
+**/.gradle/
+**/.kotlin/
+**/local.properties
+**/GeneratedPluginRegistrant.java
+*.jks
+*.keystore
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
